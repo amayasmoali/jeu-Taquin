@@ -8,7 +8,7 @@ Jeu du taquin en Java avec interface graphique Swing, réalisé en binôme dans 
 - **controleur** : `ControleurClavier` et `ControleurSouris`
 
 
-![Aperçu du jeu](apercu.png)
+![Aperçu du jeu](aperc.png)
 
 
 ## Lancer le jeu
@@ -34,4 +34,4 @@ Autres commandes :
 Java · Swing · MVC · Pattern Observateur · Ant · Javadoc · Git
 
 ## Auteur
-- TALAMALEK Nour El Houda
+- Moali Amayas
